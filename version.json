@@ -1,0 +1,26 @@
+{
+    "version":  "1.2.2-cn.1",
+    "built":  "2026-12-10T08:56:19Z",
+    "files":  [
+                  {
+                      "path":  "av_libglesv2.dll",
+                      "sha256":  "53191a77fe783cd757ca7767077c2a64a662e7043777a5b4ab74980d4a0b73e3"
+                  },
+                  {
+                      "path":  "libHarfBuzzSharp.dll",
+                      "sha256":  "145ade963eba427027d5e1381db5d51a0ef9e98e9fef9efbfa6074ca20da246f"
+                  },
+                  {
+                      "path":  "libSkiaSharp.dll",
+                      "sha256":  "7dec3ba900ab353491e6446f0083739924c6f8dd668832e2f09d38ebffdbbe1c"
+                  },
+                  {
+                      "path":  "oo2core.dll",
+                      "sha256":  "4758c7901cbd68df1848b7afed48c1975ad59b509886c21b87c0e91d717446b5"
+                  },
+                  {
+                      "path":  "PoeRedux.exe",
+                      "sha256":  "77a28c29c237e0f69a55ed64974fbab751d4b558bb1827dc9041dcf9d792baa7"
+                  }
+              ]
+}

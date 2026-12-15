@@ -1,26 +1,26 @@
 {
-  "version": "1.2.2-cn.19",
-  "built": "2026-12-14T20:21:06Z",
-  "files": [
-    {
-      "path": "av_libglesv2.dll",
-      "sha256": "53191a77fe783cd757ca7767077c2a64a662e7043777a5b4ab74980d4a0b73e3"
-    },
-    {
-      "path": "libHarfBuzzSharp.dll",
-      "sha256": "145ade963eba427027d5e1381db5d51a0ef9e98e9fef9efbfa6074ca20da246f"
-    },
-    {
-      "path": "libSkiaSharp.dll",
-      "sha256": "7dec3ba900ab353491e6446f0083739924c6f8dd668832e2f09d38ebffdbbe1c"
-    },
-    {
-      "path": "oo2core.dll",
-      "sha256": "4758c7901cbd68df1848b7afed48c1975ad59b509886c21b87c0e91d717446b5"
-    },
-    {
-      "path": "PoeRedux.exe",
-      "sha256": "20bb7e561cf9320f4e939336a5e59bdb067bf05464ada5382b2702a4497a9f3e"
-    }
-  ]
+    "version":  "1.2.3-cn.1",
+    "built":  "2026-12-15T05:39:49Z",
+    "files":  [
+                  {
+                      "path":  "av_libglesv2.dll",
+                      "sha256":  "53191a77fe783cd757ca7767077c2a64a662e7043777a5b4ab74980d4a0b73e3"
+                  },
+                  {
+                      "path":  "libHarfBuzzSharp.dll",
+                      "sha256":  "145ade963eba427027d5e1381db5d51a0ef9e98e9fef9efbfa6074ca20da246f"
+                  },
+                  {
+                      "path":  "libSkiaSharp.dll",
+                      "sha256":  "7dec3ba900ab353491e6446f0083739924c6f8dd668832e2f09d38ebffdbbe1c"
+                  },
+                  {
+                      "path":  "oo2core.dll",
+                      "sha256":  "4758c7901cbd68df1848b7afed48c1975ad59b509886c21b87c0e91d717446b5"
+                  },
+                  {
+                      "path":  "PoeRedux.exe",
+                      "sha256":  "eb20f45019769fa4a556204f08b9c3f709afb403c4d9ab65ae5629a6efd844fe"
+                  }
+              ]
 }

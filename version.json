@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2-cn.16",
-  "built": "2026-12-13T21:04:46Z",
+  "version": "1.2.2-cn.19",
+  "built": "2026-12-14T20:21:06Z",
   "files": [
     {
       "path": "av_libglesv2.dll",
@@ -20,7 +20,7 @@
     },
     {
       "path": "PoeRedux.exe",
-      "sha256": "674a691e5825602541e7d4b31e195d9d92e53e4ad6de0b383a6524693ea7a191"
+      "sha256": "20bb7e561cf9320f4e939336a5e59bdb067bf05464ada5382b2702a4497a9f3e"
     }
   ]
 }
